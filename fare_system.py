@@ -40,5 +40,5 @@ class Jeepney(Vehicle):
     return fare
 
   def describe(self):
-    print(f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Capacity: {self.get_capacity()}"
+    print(f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Capacity: {self.get_capacity()}")
     
